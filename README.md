@@ -1,16 +1,27 @@
-## Hi there 👋
+# Hi, I'm Prasath 👋
 
-<!--
-**prasath-r1/prasath-r1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Aspiring Frontend Developer | React.js Developer
 
-Here are some ideas to get you started:
+I'm a passionate frontend developer and MCA student interested in building clean, responsive, and user-friendly web applications.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 About Me
+- 🌱 Currently learning React.js and frontend development.
+- 💻 Interested in building real-world web applications.
+- 🎯 Looking for an opportunity to start my career as a Frontend Developer.
+- 📌 Check out my project: [JobTrack – Job Application Tracker](https://github.com/prasath-r1/JobTrack)
+
+### 🛠️ Skills
+- HTML
+- CSS
+- JavaScript
+- React.js
+- Bootstrap
+- Git & GitHub
+
+### 📂 Featured Project
+**JobTrack – Job Application Tracker**
+
+A React application to manage job applications, track application statuses, search and filter records, and monitor progress through a dashboard.
+
+### 🤝 Connect With Me
+- GitHub: [prasath-r1](https://github.com/prasath-r1)
